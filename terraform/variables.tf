@@ -12,5 +12,5 @@ variable "instances" {
 variable "base_port" {
   description = "Host ports start here, plus your seed"
   type        = number
-  default     = 18700
+  default     = 8500
 }

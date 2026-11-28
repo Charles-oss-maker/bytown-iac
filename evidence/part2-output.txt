@@ -1,4 +1,4 @@
 urls = [
-  "http://localhost:18711",
-  "http://localhost:18712",
+  "http://localhost:8511",
+  "http://localhost:8512",
 ]
