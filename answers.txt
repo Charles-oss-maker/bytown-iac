@@ -1,1 +1,6 @@
-1. I would use a VM because I need a full Windows operating system.
+Q1: I would use a VM because I need a full Windows operating system.
+Q2: Vagrant creates and configures VMs from a file, making setups repeatable.
+Q3: It causes configuration drift and makes the setup harder to reproduce.
+Q4: Plan previews the changes, while apply makes those changes.
+Q5: I would stop and investigate because the database will be destroyed and recreated.
+Q6: The shared responsibility model says both the cloud provider and customer have security duties.
